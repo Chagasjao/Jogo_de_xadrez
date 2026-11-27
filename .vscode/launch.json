@@ -1,0 +1,27 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "1 - Servidor",
+            "request": "launch",
+            "mainClass": "server.Servidor"
+        },
+        {
+            "type": "java",
+            "name": "2 - Cliente Joao",
+            "request": "launch",
+            "mainClass": "client.ClienteConsole",
+            "args": "localhost Joao",
+            "console": "integratedTerminal"
+        },
+        {
+            "type": "java",
+            "name": "3 - Cliente Andre",
+            "request": "launch",
+            "mainClass": "client.ClienteConsole",
+            "args": "localhost Andre",
+            "console": "integratedTerminal"
+        }
+    ]
+}
